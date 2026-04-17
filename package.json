@@ -1,0 +1,19 @@
+{
+  "name": "darkmate",
+  "displayName": "Darkmate",
+  "description": "Darkmate color scheme from gedit, ported to VS Code",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Darkmate",
+        "uiTheme": "vs-dark",
+        "path": "./themes/darkmate-color-theme.json"
+      }
+    ]
+  }
+}
